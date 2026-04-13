@@ -1,0 +1,12 @@
+Variable,Data Type,Missing Values,Unique Values
+Resume_ID,int64,0,1000
+Name,str,0,989
+Skills,str,0,238
+Experience (Years),int64,0,11
+Education,str,0,5
+Certifications,str,274,3
+Job Role,str,0,4
+Recruiter Decision,str,0,2
+Salary Expectation ($),int64,0,993
+Projects Count,int64,0,11
+AI Score (0-100),int64,0,18

@@ -1,0 +1,17 @@
+{
+    "model_name": "TF-IDF Cosine Similarity",
+    "task": "resume_job_matching",
+    "threshold": 0.7,
+    "metrics": {
+        "rmse": 0.3353219505336652,
+        "mae": 0.287717647247391,
+        "r2": -3.066076061033561,
+        "accuracy": 0.5625982189628077,
+        "precision": 0.7580645161290323,
+        "recall": 0.05420991926182238,
+        "f1": 0.10118406889128095,
+        "roc_auc": 0.5169911026395428
+    },
+    "artifact_type": "tfidf_vectorizer",
+    "artifact_path": "outputs3\\models\\best_ranking_tfidf_vectorizer.joblib"
+}

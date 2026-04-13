@@ -1,0 +1,22 @@
+{
+    "model_name": "Random Forest",
+    "task": "candidate_classification",
+    "target": "Recruiter Decision",
+    "model_path": "outputs3\\models\\best_classification_pipeline.joblib",
+    "metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0
+    },
+    "required_input_columns": [
+        "combined_text",
+        "Experience (Years)",
+        "Salary Expectation ($)",
+        "Projects Count",
+        "AI Score (0-100)",
+        "Education",
+        "Job Role"
+    ]
+}

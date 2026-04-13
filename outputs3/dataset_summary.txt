@@ -1,0 +1,21 @@
+DATASET SUMMARY
+
+Classification dataset shape: (1000, 11)
+Ranking dataset shape: (9544, 35)
+
+Classification target distribution:
+Recruiter Decision
+Hire      812
+Reject    188
+Name: count, dtype: int64
+
+Ranking matched_score summary:
+count    9544.000000
+mean        0.660831
+std         0.167040
+min         0.000000
+25%         0.583333
+50%         0.683333
+75%         0.793333
+max         0.970000
+Name: matched_score, dtype: float64

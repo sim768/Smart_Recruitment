@@ -1,0 +1,1 @@
+SHAP unavailable or failed. Use permutation importance manually with the fitted pipeline and test labels if needed.

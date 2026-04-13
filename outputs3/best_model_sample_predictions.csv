@@ -1,0 +1,201 @@
+combined_text,Experience (Years),Salary Expectation ($),Projects Count,AI Score (0-100),Education,Job Role,actual,predicted,predicted_probability_hire
+linux cybersecurity | phd | cybersecurity analyst,7,106469,0,80,PhD,Cybersecurity Analyst,1,1,0.8439937654937655
+networking ethical hacking | mba | deep learning specialization | cybersecurity analyst,7,92270,3,100,MBA,Cybersecurity Analyst,1,1,0.9410740740740742
+python deep learning machine learning | b.tech | aws certified | data scientist,0,72251,6,55,B.Tech,Data Scientist,0,0,0.21132001168765874
+nlp python | phd | google ml | ai researcher,10,100218,10,100,PhD,AI Researcher,1,1,0.9720767195767197
+ethical hacking networking | b.sc | aws certified | cybersecurity analyst,6,119478,2,90,B.Sc,Cybersecurity Analyst,1,1,0.9228910533910534
+python tensorflow | m.tech | aws certified | ai researcher,0,77225,1,25,M.Tech,AI Researcher,0,0,0.19220253820253821
+deep learning machine learning | b.tech | google ml | data scientist,4,88986,2,70,B.Tech,Data Scientist,1,1,0.9462024503037929
+tensorflow nlp python | mba | google ml | ai researcher,0,40720,2,35,MBA,AI Researcher,0,0,0.15075976800976804
+java c++ react sql | phd | google ml | software engineer,8,77705,0,100,PhD,Software Engineer,1,1,0.9889444444444446
+nlp tensorflow | b.sc | aws certified | ai researcher,2,52471,10,90,B.Sc,AI Researcher,1,1,0.8962556887556888
+sql machine learning deep learning | m.tech | data scientist,8,61880,8,100,M.Tech,Data Scientist,1,1,0.9309251443001443
+sql deep learning python machine learning | b.sc | google ml | data scientist,8,118651,5,100,B.Sc,Data Scientist,1,1,0.9944920634920635
+ethical hacking cybersecurity networking | b.sc | deep learning specialization | cybersecurity analyst,3,50972,1,60,B.Sc,Cybersecurity Analyst,0,0,0.3287319688109162
+deep learning machine learning | phd | google ml | data scientist,0,73914,1,25,PhD,Data Scientist,0,0,0.08208216619981323
+nlp tensorflow | phd | deep learning specialization | ai researcher,7,48195,0,90,PhD,AI Researcher,1,1,0.9592636684303352
+python tensorflow nlp | b.tech | ai researcher,6,56712,5,100,B.Tech,AI Researcher,1,1,0.7570657367324032
+tensorflow nlp python | mba | google ml | ai researcher,9,57419,7,100,MBA,AI Researcher,1,1,0.9745634920634924
+deep learning python sql machine learning | b.sc | aws certified | data scientist,3,113134,5,85,B.Sc,Data Scientist,1,1,0.9814107744107743
+python sql machine learning deep learning | b.tech | aws certified | data scientist,4,65571,5,95,B.Tech,Data Scientist,1,1,0.9760774410774409
+tensorflow nlp pytorch python | m.tech | google ml | ai researcher,8,53090,6,100,M.Tech,AI Researcher,1,1,0.9862777777777777
+machine learning python sql | b.tech | deep learning specialization | data scientist,6,116481,8,100,B.Tech,Data Scientist,1,1,0.9875086580086578
+python tensorflow | b.sc | ai researcher,3,82959,3,55,B.Sc,AI Researcher,0,0,0.3343218685148511
+networking linux ethical hacking | mba | aws certified | cybersecurity analyst,3,102914,6,85,MBA,Cybersecurity Analyst,1,1,0.9501649510333723
+c++ sql java react | b.sc | software engineer,7,117476,10,100,B.Sc,Software Engineer,1,1,0.9783703703703704
+machine learning python | mba | deep learning specialization | data scientist,1,50397,8,70,MBA,Data Scientist,1,1,0.8707308802308804
+networking ethical hacking linux cybersecurity | phd | google ml | cybersecurity analyst,3,115708,9,100,PhD,Cybersecurity Analyst,1,1,0.9887134502923977
+python pytorch tensorflow nlp | m.tech | ai researcher,9,91064,5,100,M.Tech,AI Researcher,1,1,0.9895324302134647
+python machine learning | b.sc | deep learning specialization | data scientist,2,71635,1,45,B.Sc,Data Scientist,0,0,0.13232681207681204
+machine learning deep learning sql python | phd | data scientist,1,60495,7,65,PhD,Data Scientist,1,1,0.8411432178932177
+sql c++ react java | mba | google ml | software engineer,4,59448,9,100,MBA,Software Engineer,1,1,0.9771746031746034
+pytorch python nlp tensorflow | m.tech | deep learning specialization | ai researcher,0,67037,9,75,M.Tech,AI Researcher,1,1,0.930650522317189
+react c++ java | mba | deep learning specialization | software engineer,10,76012,1,100,MBA,Software Engineer,1,1,0.9468367003367003
+machine learning deep learning sql | b.sc | aws certified | data scientist,0,63564,6,55,B.Sc,Data Scientist,0,0,0.19598544973544973
+python tensorflow nlp | m.tech | ai researcher,10,118077,8,100,M.Tech,AI Researcher,1,1,0.8151993346160011
+sql react java | mba | google ml | software engineer,2,62666,1,50,MBA,Software Engineer,0,0,0.15890903540903542
+python nlp | b.tech | deep learning specialization | ai researcher,7,68447,10,100,B.Tech,AI Researcher,1,1,0.9154931647872824
+sql deep learning | phd | data scientist,4,97719,8,90,PhD,Data Scientist,1,1,0.9686649678823591
+python deep learning | b.tech | data scientist,7,104891,2,90,B.Tech,Data Scientist,1,1,0.9711862412949369
+linux ethical hacking | phd | aws certified | cybersecurity analyst,1,60465,3,45,PhD,Cybersecurity Analyst,0,0,0.19624511137011133
+deep learning python sql | b.sc | deep learning specialization | data scientist,2,119054,8,85,B.Sc,Data Scientist,1,1,0.8718651811151813
+react sql java | b.tech | aws certified | software engineer,0,49006,3,40,B.Tech,Software Engineer,0,0,0.12875264550264548
+sql react c++ java | phd | deep learning specialization | software engineer,3,71138,8,100,PhD,Software Engineer,1,1,0.986
+networking cybersecurity ethical hacking | b.sc | google ml | cybersecurity analyst,2,63016,7,80,B.Sc,Cybersecurity Analyst,1,1,0.9014748064972523
+pytorch tensorflow nlp | b.tech | ai researcher,4,90906,3,70,B.Tech,AI Researcher,1,1,0.7455212916550635
+pytorch nlp | mba | ai researcher,1,105641,2,30,MBA,AI Researcher,0,0,0.12533014694856795
+nlp pytorch tensorflow | phd | deep learning specialization | ai researcher,2,47573,3,60,PhD,AI Researcher,0,0,0.2560119047619048
+nlp tensorflow python pytorch | phd | aws certified | ai researcher,9,112005,10,100,PhD,AI Researcher,1,1,0.9988888888888887
+sql deep learning machine learning | mba | data scientist,1,44099,8,65,MBA,Data Scientist,1,1,0.8316250954927425
+ethical hacking networking | mba | deep learning specialization | cybersecurity analyst,2,49346,3,55,MBA,Cybersecurity Analyst,0,0,0.2698447951830305
+java sql | m.tech | aws certified | software engineer,2,83473,10,90,M.Tech,Software Engineer,1,1,0.8672281676118886
+nlp tensorflow python | m.tech | ai researcher,3,66403,10,95,M.Tech,AI Researcher,1,1,0.8078010535598256
+linux networking cybersecurity ethical hacking | b.tech | deep learning specialization | cybersecurity analyst,8,40945,4,100,B.Tech,Cybersecurity Analyst,1,1,0.9669444444444444
+machine learning sql | b.sc | deep learning specialization | data scientist,5,108012,7,100,B.Sc,Data Scientist,1,1,0.9829854312354313
+java react | phd | google ml | software engineer,6,80278,4,100,PhD,Software Engineer,1,1,0.9738472222222221
+deep learning python machine learning sql | mba | deep learning specialization | data scientist,10,63516,2,100,MBA,Data Scientist,1,1,0.9931884057971014
+networking linux ethical hacking | b.tech | google ml | cybersecurity analyst,7,96689,3,100,B.Tech,Cybersecurity Analyst,1,1,0.9332288824723038
+python machine learning | b.sc | data scientist,5,65003,1,65,B.Sc,Data Scientist,1,1,0.9325922318422317
+sql java c++ | b.tech | deep learning specialization | software engineer,4,113251,8,100,B.Tech,Software Engineer,1,1,0.9710279263220438
+deep learning python sql machine learning | phd | data scientist,0,95742,2,30,PhD,Data Scientist,0,0,0.0848388555888556
+pytorch tensorflow nlp | mba | deep learning specialization | ai researcher,6,88511,4,100,MBA,AI Researcher,1,1,0.9922530864197531
+linux networking ethical hacking | b.tech | aws certified | cybersecurity analyst,3,45475,3,70,B.Tech,Cybersecurity Analyst,1,1,0.849605561105561
+ethical hacking linux cybersecurity | mba | cybersecurity analyst,4,52722,9,100,MBA,Cybersecurity Analyst,1,1,0.9697271588061063
+ethical hacking cybersecurity networking | phd | deep learning specialization | cybersecurity analyst,2,117219,5,70,PhD,Cybersecurity Analyst,1,1,0.9162401182695298
+python nlp pytorch | phd | aws certified | ai researcher,2,80377,1,50,PhD,AI Researcher,0,0,0.15274338624338624
+sql react java c++ | mba | google ml | software engineer,9,95141,7,100,MBA,Software Engineer,1,1,0.9771746031746034
+react java | b.sc | software engineer,3,44106,0,40,B.Sc,Software Engineer,0,0,0.3108051948051948
+python machine learning deep learning | b.sc | deep learning specialization | data scientist,0,97987,10,75,B.Sc,Data Scientist,1,1,0.89689417989418
+c++ sql java | phd | deep learning specialization | software engineer,1,68682,7,70,PhD,Software Engineer,1,1,0.9661111111111113
+ethical hacking cybersecurity | phd | google ml | cybersecurity analyst,5,92506,5,95,PhD,Cybersecurity Analyst,1,1,0.9031501670843777
+linux ethical hacking cybersecurity networking | b.tech | aws certified | cybersecurity analyst,7,61624,1,100,B.Tech,Cybersecurity Analyst,1,1,0.9836944444444443
+networking ethical hacking linux cybersecurity | m.tech | google ml | cybersecurity analyst,10,56891,0,100,M.Tech,Cybersecurity Analyst,1,1,0.9707777777777779
+deep learning machine learning python sql | b.tech | aws certified | data scientist,5,78601,7,100,B.Tech,Data Scientist,1,1,0.987040404040404
+c++ react java sql | m.tech | software engineer,9,99057,8,100,M.Tech,Software Engineer,1,1,0.9308571428571429
+sql java c++ react | b.sc | deep learning specialization | software engineer,6,73268,8,100,B.Sc,Software Engineer,1,1,0.9991666666666666
+pytorch python | b.tech | ai researcher,7,42236,6,100,B.Tech,AI Researcher,1,1,0.827127064293731
+sql machine learning | phd | deep learning specialization | data scientist,3,112466,9,95,PhD,Data Scientist,1,1,0.9288107263107263
+python nlp tensorflow pytorch | b.tech | aws certified | ai researcher,9,95912,10,100,B.Tech,AI Researcher,1,1,0.9892402659069326
+ethical hacking cybersecurity linux | m.tech | cybersecurity analyst,9,55058,3,100,M.Tech,Cybersecurity Analyst,1,1,0.9072889061421671
+networking ethical hacking | m.tech | aws certified | cybersecurity analyst,1,65217,6,60,M.Tech,Cybersecurity Analyst,0,0,0.2939167444755679
+java react | phd | deep learning specialization | software engineer,6,54170,7,100,PhD,Software Engineer,1,1,0.9782777777777778
+ethical hacking linux | m.tech | deep learning specialization | cybersecurity analyst,7,91922,0,90,M.Tech,Cybersecurity Analyst,1,1,0.9506190476190477
+java c++ react sql | mba | deep learning specialization | software engineer,5,64162,7,100,MBA,Software Engineer,1,1,0.9825
+linux cybersecurity ethical hacking networking | b.tech | aws certified | cybersecurity analyst,2,59397,10,100,B.Tech,Cybersecurity Analyst,1,1,0.966830065359477
+python deep learning | b.tech | aws certified | data scientist,9,108567,1,100,B.Tech,Data Scientist,1,1,0.9538298199385156
+networking ethical hacking | b.tech | cybersecurity analyst,0,97659,4,30,B.Tech,Cybersecurity Analyst,0,0,0.20589956911280435
+sql java react c++ | mba | deep learning specialization | software engineer,4,101488,5,95,MBA,Software Engineer,1,1,0.9926666666666665
+cybersecurity ethical hacking linux networking | mba | google ml | cybersecurity analyst,8,102247,8,100,MBA,Cybersecurity Analyst,1,1,0.9813492063492062
+react c++ java sql | m.tech | aws certified | software engineer,0,80517,8,70,M.Tech,Software Engineer,1,1,0.8738547008547008
+sql java | b.tech | aws certified | software engineer,8,83833,8,100,B.Tech,Software Engineer,1,1,0.9745708804546015
+sql java c++ | b.tech | aws certified | software engineer,9,84959,6,100,B.Tech,Software Engineer,1,1,0.9693874673764514
+sql machine learning | b.sc | google ml | data scientist,9,54846,8,100,B.Sc,Data Scientist,1,1,0.9626400913900914
+sql python machine learning deep learning | m.tech | google ml | data scientist,3,65930,5,85,M.Tech,Data Scientist,1,1,0.9637777777777777
+tensorflow nlp pytorch | b.sc | deep learning specialization | ai researcher,3,65916,9,100,B.Sc,AI Researcher,1,1,0.960732905982906
+sql react java | phd | aws certified | software engineer,6,99537,10,100,PhD,Software Engineer,1,1,1.0
+machine learning deep learning | b.tech | aws certified | data scientist,7,43930,8,100,B.Tech,Data Scientist,1,1,0.9454431818181818
+java c++ react | m.tech | software engineer,9,54990,1,100,M.Tech,Software Engineer,1,1,0.9504217772967775
+networking linux ethical hacking cybersecurity | m.tech | aws certified | cybersecurity analyst,3,115553,9,100,M.Tech,Cybersecurity Analyst,1,1,0.9809722222222222
+sql machine learning python deep learning | m.tech | deep learning specialization | data scientist,7,119474,3,100,M.Tech,Data Scientist,1,1,0.9707360248447205
+python nlp | b.sc | google ml | ai researcher,5,54525,8,100,B.Sc,AI Researcher,1,1,0.9781473102061337
+linux networking ethical hacking cybersecurity | b.sc | aws certified | cybersecurity analyst,8,111242,5,100,B.Sc,Cybersecurity Analyst,1,1,0.9882222222222221
+java sql c++ | phd | software engineer,8,59474,3,100,PhD,Software Engineer,1,1,0.9219869821933577
+deep learning python sql | b.sc | google ml | data scientist,3,64716,2,65,B.Sc,Data Scientist,1,1,0.9108280939956129
+sql c++ | m.tech | deep learning specialization | software engineer,7,61986,5,100,M.Tech,Software Engineer,1,1,0.8729324192991915
+sql machine learning python deep learning | b.sc | deep learning specialization | data scientist,6,53286,5,100,B.Sc,Data Scientist,1,1,0.9973737373737372
+react sql java c++ | b.sc | deep learning specialization | software engineer,5,75828,4,100,B.Sc,Software Engineer,1,1,0.9970000000000001
+machine learning sql python deep learning | b.tech | google ml | data scientist,7,71459,0,100,B.Tech,Data Scientist,1,1,0.9904166666666666
+machine learning python deep learning | m.tech | data scientist,3,81656,7,80,M.Tech,Data Scientist,1,1,0.9207946127946129
+ethical hacking networking linux cybersecurity | b.sc | google ml | cybersecurity analyst,1,97517,9,85,B.Sc,Cybersecurity Analyst,1,1,0.9279126984126983
+linux networking ethical hacking | b.sc | cybersecurity analyst,7,79874,6,100,B.Sc,Cybersecurity Analyst,1,1,0.9122063492063494
+deep learning sql machine learning python | b.sc | aws certified | data scientist,3,89915,9,100,B.Sc,Data Scientist,1,1,0.9808703703703704
+nlp tensorflow pytorch | m.tech | aws certified | ai researcher,3,112201,6,85,M.Tech,AI Researcher,1,1,0.9648086419753088
+python machine learning sql deep learning | phd | aws certified | data scientist,7,62092,2,100,PhD,Data Scientist,1,1,0.9642037037037038
+networking cybersecurity ethical hacking | phd | cybersecurity analyst,7,54150,0,85,PhD,Cybersecurity Analyst,1,1,0.941121212121212
+python tensorflow nlp | mba | aws certified | ai researcher,1,52956,8,75,MBA,AI Researcher,1,1,0.953646742146742
+sql machine learning deep learning | b.sc | data scientist,4,75186,1,60,B.Sc,Data Scientist,0,0,0.3280674603174603
+networking cybersecurity linux | phd | deep learning specialization | cybersecurity analyst,2,55337,6,75,PhD,Cybersecurity Analyst,1,1,0.8794929104711711
+deep learning machine learning python sql | mba | google ml | data scientist,10,113002,1,100,MBA,Data Scientist,1,1,0.9915404040404038
+networking cybersecurity ethical hacking | b.tech | cybersecurity analyst,8,94140,4,100,B.Tech,Cybersecurity Analyst,1,1,0.9094226190476189
+java react sql c++ | m.tech | google ml | software engineer,8,61601,7,100,M.Tech,Software Engineer,1,1,0.9988888888888887
+cybersecurity ethical hacking linux | b.tech | deep learning specialization | cybersecurity analyst,9,59885,2,100,B.Tech,Cybersecurity Analyst,1,1,0.9446111111111108
+ethical hacking networking | mba | deep learning specialization | cybersecurity analyst,6,61633,4,100,MBA,Cybersecurity Analyst,1,1,0.9665740740740739
+machine learning python deep learning | b.tech | data scientist,7,47698,8,100,B.Tech,Data Scientist,1,1,0.9552617845117846
+python nlp pytorch tensorflow | b.sc | ai researcher,4,61931,8,100,B.Sc,AI Researcher,1,1,0.9688756613756614
+linux networking cybersecurity ethical hacking | phd | cybersecurity analyst,7,91604,3,100,PhD,Cybersecurity Analyst,1,1,0.9894841269841271
+python sql machine learning | mba | google ml | data scientist,10,114118,2,100,MBA,Data Scientist,1,1,0.9237771765271765
+sql machine learning | b.tech | data scientist,2,116999,2,40,B.Tech,Data Scientist,0,0,0.16295990442729574
+java react c++ | phd | deep learning specialization | software engineer,0,47445,2,35,PhD,Software Engineer,0,0,0.11876388888888888
+deep learning machine learning | mba | deep learning specialization | data scientist,0,103294,5,45,MBA,Data Scientist,0,0,0.16161700336700335
+linux ethical hacking | mba | google ml | cybersecurity analyst,10,41917,9,100,MBA,Cybersecurity Analyst,1,1,0.8878670983013089
+machine learning deep learning sql python | phd | aws certified | data scientist,2,80720,6,80,PhD,Data Scientist,1,1,0.9089090909090908
+ethical hacking cybersecurity | b.sc | cybersecurity analyst,0,47079,8,50,B.Sc,Cybersecurity Analyst,0,0,0.3164514243926008
+deep learning sql | b.tech | aws certified | data scientist,6,106433,0,80,B.Tech,Data Scientist,1,1,0.8005773071957282
+deep learning sql machine learning python | mba | aws certified | data scientist,1,86355,4,60,MBA,Data Scientist,0,0,0.14707311207311208
+ethical hacking cybersecurity linux networking | mba | google ml | cybersecurity analyst,0,102527,7,65,MBA,Cybersecurity Analyst,1,1,0.8221959706959707
+react java c++ | b.sc | aws certified | software engineer,6,103874,5,100,B.Sc,Software Engineer,1,1,0.995
+python nlp | phd | deep learning specialization | ai researcher,0,81970,10,70,PhD,AI Researcher,1,1,0.9192827974494642
+pytorch tensorflow | phd | aws certified | ai researcher,5,43681,4,90,PhD,AI Researcher,1,1,0.9694938271604938
+c++ sql java | b.sc | software engineer,7,115535,5,100,B.Sc,Software Engineer,1,1,0.9379589955601078
+python deep learning machine learning sql | phd | google ml | data scientist,3,77893,10,100,PhD,Data Scientist,1,1,0.9905555555555554
+tensorflow nlp pytorch | b.tech | deep learning specialization | ai researcher,6,63269,0,85,B.Tech,AI Researcher,1,1,0.9472645502645503
+nlp pytorch python | phd | google ml | ai researcher,4,45733,9,100,PhD,AI Researcher,1,1,0.9792222222222222
+python tensorflow pytorch nlp | phd | ai researcher,3,63325,8,90,PhD,AI Researcher,1,1,0.9789197530864198
+java sql | mba | software engineer,2,66087,9,75,MBA,Software Engineer,1,1,0.8399981970993095
+ethical hacking linux cybersecurity networking | b.sc | deep learning specialization | cybersecurity analyst,6,85255,10,100,B.Sc,Cybersecurity Analyst,1,1,0.9824444444444445
+deep learning machine learning sql python | m.tech | aws certified | data scientist,8,51283,4,100,M.Tech,Data Scientist,1,1,0.9399259259259258
+sql python | mba | aws certified | data scientist,8,104379,6,100,MBA,Data Scientist,1,1,0.9766452991452993
+java c++ react sql | b.sc | software engineer,4,98181,8,100,B.Sc,Software Engineer,1,1,0.9676560846560847
+ethical hacking cybersecurity | mba | aws certified | cybersecurity analyst,0,68407,4,40,MBA,Cybersecurity Analyst,0,0,0.165390873015873
+tensorflow pytorch python nlp | mba | aws certified | ai researcher,4,61757,2,80,MBA,AI Researcher,1,1,0.9923412698412699
+tensorflow nlp pytorch python | phd | aws certified | ai researcher,1,83138,3,55,PhD,AI Researcher,0,0,0.1082255291005291
+java sql | m.tech | deep learning specialization | software engineer,8,96786,4,100,M.Tech,Software Engineer,1,1,0.9263127988569164
+tensorflow python nlp | mba | ai researcher,10,63362,6,100,MBA,AI Researcher,1,1,0.9899316239316239
+react sql | phd | deep learning specialization | software engineer,10,50166,10,100,PhD,Software Engineer,1,1,0.9820156695156695
+sql deep learning | phd | deep learning specialization | data scientist,0,118976,8,60,PhD,Data Scientist,0,0,0.3378603896103896
+networking ethical hacking | phd | deep learning specialization | cybersecurity analyst,0,63561,5,45,PhD,Cybersecurity Analyst,0,0,0.24657892216715743
+python machine learning deep learning sql | phd | google ml | data scientist,1,113545,6,70,PhD,Data Scientist,1,1,0.8562331649831649
+machine learning deep learning python | phd | data scientist,3,107521,10,95,PhD,Data Scientist,1,1,0.945675925925926
+networking ethical hacking | m.tech | aws certified | cybersecurity analyst,0,74792,5,45,M.Tech,Cybersecurity Analyst,0,0,0.23091674447556798
+linux cybersecurity networking ethical hacking | b.tech | aws certified | cybersecurity analyst,6,109463,6,100,B.Tech,Cybersecurity Analyst,1,1,0.9966666666666667
+sql machine learning | phd | deep learning specialization | data scientist,1,95743,4,50,PhD,Data Scientist,0,0,0.16913359788359789
+tensorflow nlp python pytorch | b.sc | ai researcher,3,95357,8,90,B.Sc,AI Researcher,1,1,0.9701752873563217
+python deep learning machine learning | b.tech | deep learning specialization | data scientist,2,98024,2,55,B.Tech,Data Scientist,0,0,0.23463323713323708
+tensorflow python nlp | m.tech | aws certified | ai researcher,9,101293,0,100,M.Tech,AI Researcher,1,1,0.9469003188169854
+sql machine learning | m.tech | aws certified | data scientist,5,99076,8,100,M.Tech,Data Scientist,1,1,0.8323286805786806
+tensorflow pytorch python | b.tech | google ml | ai researcher,5,79333,5,100,B.Tech,AI Researcher,1,1,0.9665925925925927
+machine learning python deep learning sql | b.sc | google ml | data scientist,1,55166,4,60,B.Sc,Data Scientist,0,0,0.1950199190787426
+ethical hacking cybersecurity networking linux | b.tech | aws certified | cybersecurity analyst,5,104149,9,100,B.Tech,Cybersecurity Analyst,1,1,0.9979166666666667
+python deep learning sql machine learning | phd | data scientist,9,45043,5,100,PhD,Data Scientist,1,1,0.9168650793650795
+tensorflow python | b.sc | ai researcher,5,114286,6,90,B.Sc,AI Researcher,1,1,0.8498903740833565
+linux ethical hacking networking | b.sc | aws certified | cybersecurity analyst,5,45733,0,75,B.Sc,Cybersecurity Analyst,1,1,0.9332539682539682
+deep learning python machine learning sql | b.sc | aws certified | data scientist,6,50340,0,90,B.Sc,Data Scientist,1,1,0.9800925925925927
+networking linux ethical hacking | phd | cybersecurity analyst,4,107425,2,65,PhD,Cybersecurity Analyst,1,1,0.867015643713012
+pytorch tensorflow nlp python | b.sc | google ml | ai researcher,10,50188,3,100,B.Sc,AI Researcher,1,1,0.9679828820417057
+networking cybersecurity ethical hacking linux | b.tech | cybersecurity analyst,4,113477,2,70,B.Tech,Cybersecurity Analyst,1,1,0.9060299422799422
+pytorch python tensorflow | mba | ai researcher,4,84358,2,65,MBA,AI Researcher,1,1,0.865225696817802
+pytorch python | b.sc | aws certified | ai researcher,8,116934,10,100,B.Sc,AI Researcher,1,1,0.9568636363636366
+c++ java react | mba | google ml | software engineer,4,53412,0,65,MBA,Software Engineer,1,1,0.925556216931217
+cybersecurity ethical hacking networking | mba | google ml | cybersecurity analyst,0,62708,5,50,MBA,Cybersecurity Analyst,0,0,0.16578761950124182
+tensorflow python nlp pytorch | b.tech | ai researcher,4,94202,4,80,B.Tech,AI Researcher,1,1,0.9232400793650793
+sql machine learning deep learning python | phd | aws certified | data scientist,5,91828,10,100,PhD,Data Scientist,1,1,0.989537037037037
+deep learning sql python machine learning | phd | deep learning specialization | data scientist,1,52288,1,45,PhD,Data Scientist,0,0,0.12345103205972772
+sql c++ java react | m.tech | google ml | software engineer,3,44121,0,60,M.Tech,Software Engineer,0,0,0.3800654761904762
+c++ java sql | mba | aws certified | software engineer,6,40595,1,90,MBA,Software Engineer,1,1,0.9307510151347359
+machine learning python deep learning | b.tech | deep learning specialization | data scientist,0,91454,1,30,B.Tech,Data Scientist,0,0,0.18963684463684463
+linux ethical hacking cybersecurity | phd | deep learning specialization | cybersecurity analyst,8,102480,5,100,PhD,Cybersecurity Analyst,1,1,0.9970833333333333
+ethical hacking cybersecurity networking | b.tech | cybersecurity analyst,8,66329,0,95,B.Tech,Cybersecurity Analyst,1,1,0.8630497835497837
+sql machine learning | b.sc | deep learning specialization | data scientist,5,42998,6,100,B.Sc,Data Scientist,1,1,0.944687210937211
+pytorch python | m.tech | aws certified | ai researcher,4,54228,1,65,M.Tech,AI Researcher,1,1,0.8462756533589867
+react c++ | b.sc | software engineer,9,102113,6,100,B.Sc,Software Engineer,1,1,0.8921273633773633
+react sql java c++ | phd | aws certified | software engineer,1,58162,5,65,PhD,Software Engineer,1,1,0.8318214285714286
+python tensorflow | b.tech | google ml | ai researcher,5,88058,0,70,B.Tech,AI Researcher,1,1,0.8564131794131795
+ethical hacking linux | mba | cybersecurity analyst,2,116969,7,65,MBA,Cybersecurity Analyst,1,1,0.9101608124990478
+sql java react | b.sc | google ml | software engineer,6,67745,3,100,B.Sc,Software Engineer,1,1,0.9786601307189542
+python sql machine learning deep learning | m.tech | deep learning specialization | data scientist,0,69800,6,60,M.Tech,Data Scientist,0,0,0.1910185185185185
+sql deep learning | b.tech | deep learning specialization | data scientist,6,116832,1,85,B.Tech,Data Scientist,1,1,0.900359066859067
+deep learning machine learning | m.tech | aws certified | data scientist,7,87562,9,100,M.Tech,Data Scientist,1,1,0.928361928104575
+python deep learning | b.tech | data scientist,5,67218,3,75,B.Tech,Data Scientist,1,1,0.9720195746282703
+networking cybersecurity | phd | cybersecurity analyst,7,50704,0,80,PhD,Cybersecurity Analyst,1,1,0.7923350353350355
+sql java c++ react | b.sc | software engineer,5,57546,4,90,B.Sc,Software Engineer,1,1,0.9415608465608466
+c++ react sql java | phd | deep learning specialization | software engineer,5,101120,5,100,PhD,Software Engineer,1,1,1.0

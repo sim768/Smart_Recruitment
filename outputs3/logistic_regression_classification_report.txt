@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+      Reject       1.00      0.97      0.99        38
+        Hire       0.99      1.00      1.00       162
+
+    accuracy                           0.99       200
+   macro avg       1.00      0.99      0.99       200
+weighted avg       1.00      0.99      0.99       200

@@ -1,0 +1,32 @@
+AI-BASED SMART RECRUITMENT SYSTEM - FINAL SUMMARY
+
+1. CLASSIFICATION RESULTS
+ accuracy  precision  recall       f1  roc_auc               model
+    1.000   1.000000     1.0 1.000000      1.0       Random Forest
+    1.000   1.000000     1.0 1.000000      1.0   Gradient Boosting
+    0.995   0.993865     1.0 0.996923      1.0 Logistic Regression
+
+2. RANKING RESULTS
+    rmse      mae        r2  accuracy  precision  recall       f1  roc_auc                    model
+0.335322 0.287718 -3.066076  0.562598   0.758065 0.05421 0.101184 0.516991 TF-IDF Cosine Similarity
+
+3. GROUP-BASED FAIRNESS STYLE ANALYSIS
+ accuracy  precision  recall  f1 group_column           group_value  support
+      1.0        1.0     1.0 1.0    Education                  B.Sc       44
+      1.0        1.0     1.0 1.0    Education                B.Tech       41
+      1.0        1.0     1.0 1.0    Education                M.Tech       31
+      1.0        1.0     1.0 1.0    Education                   MBA       36
+      1.0        1.0     1.0 1.0    Education                   PhD       48
+      1.0        1.0     1.0 1.0     Job Role         AI Researcher       45
+      1.0        1.0     1.0 1.0     Job Role Cybersecurity Analyst       50
+      1.0        1.0     1.0 1.0     Job Role        Data Scientist       63
+      1.0        1.0     1.0 1.0     Job Role     Software Engineer       42
+
+4. BEST MODELS
+Best classification model: Random Forest (F1 = 1.0000)
+Best ranking model: TF-IDF Cosine Similarity (F1 = 0.1012)
+
+5. INTERPRETATION
+The classification stage predicts whether a candidate is likely to be hired or rejected based on structured and text-derived features from the AI_Resume_Screening dataset.
+The ranking stage measures semantic alignment between resume text and job description text using similarity-based models on the resume_data dataset.
+Together, the two stages support a smart recruitment workflow that combines candidate screening with candidate-job matching and ranking.

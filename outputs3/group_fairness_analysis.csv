@@ -1,0 +1,10 @@
+accuracy,precision,recall,f1,group_column,group_value,support
+1.0,1.0,1.0,1.0,Education,B.Sc,44
+1.0,1.0,1.0,1.0,Education,B.Tech,41
+1.0,1.0,1.0,1.0,Education,M.Tech,31
+1.0,1.0,1.0,1.0,Education,MBA,36
+1.0,1.0,1.0,1.0,Education,PhD,48
+1.0,1.0,1.0,1.0,Job Role,AI Researcher,45
+1.0,1.0,1.0,1.0,Job Role,Cybersecurity Analyst,50
+1.0,1.0,1.0,1.0,Job Role,Data Scientist,63
+1.0,1.0,1.0,1.0,Job Role,Software Engineer,42
